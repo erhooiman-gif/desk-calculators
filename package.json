@@ -1,0 +1,60 @@
+{
+  "name": "desk-calculators",
+  "version": "1.0.0",
+  "description": "Zero-dependency financial and underwriting calculators for small business M&A, SBA 7(a) loans, DSCR loans, house hacking, mobile home parks, 1099 and S corp taxes, laundromats, exit valuation and construction pay applications.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./sde": "./src/sde.js",
+    "./dscr": "./src/dscr.js",
+    "./house-hack": "./src/house-hack.js",
+    "./mhp": "./src/mhp.js",
+    "./tax-1099": "./src/tax-1099.js",
+    "./s-corp": "./src/s-corp.js",
+    "./laundromat": "./src/laundromat.js",
+    "./exit-valuation": "./src/exit-valuation.js",
+    "./sub-pay-app": "./src/sub-pay-app.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erhooiman-gif/desk-calculators.git"
+  },
+  "homepage": "https://github.com/erhooiman-gif/desk-calculators#readme",
+  "bugs": {
+    "url": "https://github.com/erhooiman-gif/desk-calculators/issues"
+  },
+  "keywords": [
+    "small business M&A",
+    "SBA 7(a)",
+    "SDE",
+    "seller discretionary earnings",
+    "DSCR",
+    "house hacking",
+    "S-Corp",
+    "1099",
+    "self-employment tax",
+    "QBI",
+    "laundromat",
+    "mobile home park",
+    "business valuation",
+    "construction pay app",
+    "retainage",
+    "schedule of values"
+  ],
+  "author": "Desk Tools",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false
+}
